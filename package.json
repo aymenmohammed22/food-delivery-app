@@ -5,7 +5,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/aymenmohammed22/c-digo-.git"
+    "url": "https://github.com/Aymen12332/food-delivery-app.git"
   },
   "scripts": {
     "dev": "NODE_ENV=development tsx server/index.ts",
